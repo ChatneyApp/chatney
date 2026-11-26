@@ -1,0 +1,31 @@
+@reference "@/index.css";
+
+.container {
+    @apply flex flex-row items-center;
+}
+
+.button {
+    /* same box and hover as a reaction (MessageReaction.module.css) */
+    @apply inline-flex h-9 min-w-16 flex-row items-center justify-center gap-1 rounded-full bg-[#111a30] px-3
+        text-sm text-accent-text cursor-pointer transition
+        hover:bg-surface-hover;
+}
+
+.button svg {
+    width: 18px;
+    height: 18px;
+}
+
+.counter {
+    @apply min-w-4 text-center text-base leading-none text-accent-counter;
+}
+
+/* a thread without messages: dimmed until hovered */
+.isEmpty .button {
+    @apply bg-transparent text-text-dim
+        hover:bg-surface-hover hover:text-accent-text;
+}
+
+.isEmpty .counter {
+    @apply text-text-dim;
+}

@@ -1,0 +1,16 @@
+/dist
+/node_modules
+/.idea
+/.git
+/.github
+/.claude
+/.agents
+/.codex
+/.storybook
+/storybook-static
+/coverage
+*.md
+Dockerfile
+.dockerignore
+.env
+.env.*

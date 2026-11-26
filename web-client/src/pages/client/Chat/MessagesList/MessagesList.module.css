@@ -1,0 +1,31 @@
+@reference "@/index.css";
+
+.container {
+    @apply relative flex-1 flex flex-col bg-canvas;
+}
+
+.header {
+    @apply text-lg text-accent-text font-bold m-2 mb-4;
+}
+
+.scrollArea {
+    @apply flex-1 flex flex-col items-start p-4 overflow-y-auto gap-2;
+    min-height: 0;
+}
+
+.scrollUpFab {
+    position: absolute;
+    left: 40px;
+    bottom: 100px;
+    padding: 20px;
+    z-index: 10;
+    cursor: pointer;
+    opacity: 0.5;
+    background-color: var(--color-indigo-600);
+    border-radius: 50%;
+    border: solid 1px var(--color-indigo-300);
+
+    &:hover {
+        opacity: 1;
+    }
+}

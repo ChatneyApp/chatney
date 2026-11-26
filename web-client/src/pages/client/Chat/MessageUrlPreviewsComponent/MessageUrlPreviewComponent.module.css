@@ -1,0 +1,22 @@
+@reference "@/index.css";
+
+.container {
+    @apply block p-4 bg-[#101830] border border-border rounded-xl
+        hover:border-border-hover transition-colors;
+}
+
+.siteName {
+    @apply text-xs font-bold uppercase tracking-wider text-accent-text;
+}
+
+.title {
+    @apply mt-1 font-semibold text-white;
+}
+
+.description {
+    @apply mt-0.5 text-sm text-[#8b93b0];
+}
+
+.image {
+    @apply mt-3 max-w-full rounded-lg w-100 h-auto;
+}

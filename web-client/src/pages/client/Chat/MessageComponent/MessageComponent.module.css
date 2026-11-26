@@ -1,0 +1,59 @@
+@reference "@/index.css";
+
+.container {
+    @apply relative box-border rounded-2xl p-4 flex items-start gap-3 max-w-[36em]
+        bg-surface border border-border
+        shadow-surface;
+}
+
+/* floats above the message, shown while the message is hovered or keyboard-focused */
+.actions {
+    @apply absolute right-2 bottom-full z-10 opacity-0 pointer-events-none transition-opacity;
+}
+
+.container:hover .actions,
+.container:has(:focus-visible) .actions {
+    @apply opacity-100 pointer-events-auto;
+}
+
+.innerContainer {
+    @apply flex-1 min-w-0;
+}
+
+.header {
+    @apply flex items-center gap-2 relative;
+}
+
+.userName {
+    @apply font-semibold text-indigo-100;
+}
+
+.timestamp {
+    @apply ml-auto text-xs text-text-muted;
+}
+
+.editedLabel {
+    @apply text-xs text-text-muted italic;
+}
+
+.replyQuote {
+    @apply mt-2 px-3 py-1.5 text-xs text-text-secondary border-l-2 border-indigo-400 bg-surface-sunken rounded-md [overflow-wrap:anywhere];
+    font-family: Inter, system-ui, Avenir, Helvetica, Arial, 'Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Twemoji Mozilla', sans-serif;
+}
+
+.textContent {
+    @apply text-text-body leading-relaxed py-2 whitespace-pre-wrap [overflow-wrap:anywhere];
+    font-family: Inter, system-ui, Avenir, Helvetica, Arial, 'Noto Color Emoji', 'Apple Color Emoji', 'Segoe UI Emoji', 'Segoe UI Symbol', 'Twemoji Mozilla', sans-serif;
+}
+
+.actionsRow {
+    @apply flex flex-row flex-wrap items-center gap-1 my-1 empty:hidden;
+}
+
+.isMine {
+    @apply self-end bg-surface-own border-border-strong;
+}
+
+.avatar {
+    @apply w-10 h-10 rounded-full;
+}

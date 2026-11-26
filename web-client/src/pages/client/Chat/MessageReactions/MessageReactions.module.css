@@ -1,0 +1,5 @@
+@reference "tailwindcss";
+
+.reactionsList {
+    @apply flex flex-row flex-wrap items-center gap-1 empty:hidden;
+}
